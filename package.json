@@ -1,0 +1,27 @@
+{
+  "name": "padok",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "PADOK - Takım patronluğu ve yarış simülasyonu",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "build": "tsc --noEmit && vite build",
+    "build:tek": "tsc --noEmit && vite build --mode tek && node -e \"require('fs').copyFileSync('dist-tek/index.html','PADOK.html')\"",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/three": "^0.188.0",
+    "fake-indexeddb": "^6.2.9",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "@fontsource-variable/archivo": "^5.3.1",
+    "three": "^0.188.0"
+  }
+}
