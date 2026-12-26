@@ -1,0 +1,11 @@
+{
+  "name": "PADOK",
+  "short_name": "PADOK",
+  "description": "Bir yarış takımını baştan sona yönettiğin simülasyon.",
+  "lang": "tr",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0e1417",
+  "theme_color": "#0e1417",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
